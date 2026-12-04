@@ -148,24 +148,25 @@ class BankAccount {
 let account1 = new BankAccount("Vanna", 1000);
 
 
+// Parent class for animals
 class Animal {
     makeSound() {
         throw new Error("makeSound() must be implemented.");
     }
 }
 
+// Dog class overrides the makeSound method
 class Dog extends Animal {
     makeSound() {
         return "Dog says: Woof!";
     }
 }
 
-
+// Cat class overrides the makeSound method
 class Cat extends Animal {
     makeSound() {
         return "Cat says: Meow!";
     }
-}
 
 let dog = new Dog();
 let cat = new Cat();
