@@ -49,10 +49,12 @@ class Student extends Person {
         };
     }
 
+    // Displays the student's study activity
     study() {
         return `${this.name} is studying.`;
     }
 
+    // Checks if the student passed or failed
     checkResult() {
         if (this.getGrade() >= passingGrade) {
             return `${this.name} passed!`;
