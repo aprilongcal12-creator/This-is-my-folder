@@ -77,6 +77,7 @@ class Teacher extends Person {
     }
 }
 
+// School class manages enrolled students
 class School {
     constructor(name, location) {
         this.name = name;
@@ -84,10 +85,12 @@ class School {
         this.students = [];
     }
 
+    // Adds a student to the school
     addStudent(student) {
         this.students.push(student);
     }
 
+    // Displays all enrolled students
     showStudents() {
         this.students.forEach(student => {
             console.log(student.name);
