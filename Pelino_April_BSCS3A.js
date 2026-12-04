@@ -124,23 +124,27 @@ let schoolInfo = {
     established: 1995
 };
 
+// BankAccount class demonstrating encapsulation
 class BankAccount {
-    #balance; 
+    #balance;
 
     constructor(owner, balance) {
         this.owner = owner;
         this.#balance = balance;
     }
 
+    // Adds money to the account
     deposit(amount) {
         this.#balance += amount;
     }
 
+    // Returns the current balance
     getBalance() {
         return this.#balance;
     }
 }
 
+// Creating a bank account object
 let account1 = new BankAccount("Vanna", 1000);
 
 
