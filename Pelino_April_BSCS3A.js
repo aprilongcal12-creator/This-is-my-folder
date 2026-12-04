@@ -168,9 +168,11 @@ class Cat extends Animal {
         return "Cat says: Meow!";
     }
 
+// Creating animal objects
 let dog = new Dog();
 let cat = new Cat();
 
+// Displaying animal sounds
 console.log(dog.makeSound());
 console.log(cat.makeSound());
 
