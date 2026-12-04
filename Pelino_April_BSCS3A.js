@@ -27,17 +27,21 @@ class Person {
     }
 }
 
+// Student class inherits properties from Person
 class Student extends Person {
     constructor(name, age, studentId, grade) {
         super(name, age);
         this.studentId = studentId;
 
+        // Private grade variable using closure
         let _grade = grade;
 
+        // Gets the student's grade
         this.getGrade = function () {
             return _grade;
         };
 
+        // Updates the grade if it is valid
         this.setGrade = function (newGrade) {
             if (newGrade >= 0 && newGrade <= 100) {
                 _grade = newGrade;
