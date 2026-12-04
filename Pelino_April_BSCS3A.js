@@ -15,7 +15,6 @@ class Person {
         this.age = age;
     }
 
- 
     // Returns the person's introduction
     introduce() {
         return `Hello, my name is ${this.name}.`;
@@ -98,7 +97,6 @@ class School {
     }
 }
 
-
 // Creating student objects
 let student1 = new Student("April", 20, "S001", 85);
 let student2 = new Student("Vanna", 21, "S002", 72);
@@ -108,7 +106,6 @@ let teacher1 = new Teacher("Mr. Yu", 35, "CSElec1");
 
 // Creating a school object
 let school1 = new School("Calbayog City National High School", "Calbayog City");
-
 
 // Object containing school address
 let address = {
@@ -147,7 +144,6 @@ class BankAccount {
 // Creating a bank account object
 let account1 = new BankAccount("Vanna", 1000);
 
-
 // Parent class for animals
 class Animal {
     makeSound() {
@@ -167,6 +163,7 @@ class Cat extends Animal {
     makeSound() {
         return "Cat says: Meow!";
     }
+}
 
 // Creating animal objects
 let dog = new Dog();
@@ -175,7 +172,6 @@ let cat = new Cat();
 // Displaying animal sounds
 console.log(dog.makeSound());
 console.log(cat.makeSound());
-
 
 // Checking the current school year
 if (schoolYear >= 2026) {
@@ -193,7 +189,6 @@ if (grades[0] >= passingGrade) {
 if (students.length >= 3) {
     console.log("There are at least 3 students.");
 }
-
 
 // For loop to display all students
 for (let i = 0; i < students.length; i++) {
@@ -213,25 +208,31 @@ while (i < grades.length) {
     i++;
 }
 
-
+// Displaying student information
 console.log(student1.introduce());
 console.log(student1.study());
 console.log(student1.checkResult());
 
+// Displaying second student information
 console.log(student2.introduce());
 console.log(student2.checkResult());
 
+// Displaying teacher information
 console.log(teacher1.introduce());
 console.log(teacher1.teach());
 
+// Adding students to the school
 school1.addStudent(student1);
 school1.addStudent(student2);
 
+// Displaying enrolled students
 console.log("Students enrolled:");
 school1.showStudents();
 
+// Depositing money into the bank account
 account1.deposit(500);
 console.log("Bank balance:", account1.getBalance());
 
+// Displaying address and school information
 console.log("Address:", address.city, address.province);
 console.log("Principal:", schoolInfo.principal);
