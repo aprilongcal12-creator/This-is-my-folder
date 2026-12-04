@@ -99,12 +99,14 @@ class School {
 }
 
 
+// Creating student objects
 let student1 = new Student("April", 20, "S001", 85);
-
 let student2 = new Student("Vanna", 21, "S002", 72);
 
+// Creating a teacher object
 let teacher1 = new Teacher("Mr. Yu", 35, "CSElec1");
 
+// Creating a school object
 let school1 = new School("Calbayog City National High School", "Calbayog City");
 
 
