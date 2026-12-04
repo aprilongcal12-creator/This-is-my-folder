@@ -177,16 +177,19 @@ console.log(dog.makeSound());
 console.log(cat.makeSound());
 
 
+// Checking the current school year
 if (schoolYear >= 2026) {
     console.log("Current school year.");
 }
 
+// Checking if the first grade meets the passing grade
 if (grades[0] >= passingGrade) {
     console.log("Vanna passed Math.");
 } else {
     console.log("Vanna failed Math.");
 }
 
+// Checking if there are at least three students
 if (students.length >= 3) {
     console.log("There are at least 3 students.");
 }
