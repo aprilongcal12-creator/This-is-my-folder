@@ -16,10 +16,12 @@ class Person {
     }
 
  
+    // Returns the person's introduction
     introduce() {
         return `Hello, my name is ${this.name}.`;
     }
 
+    // Returns the person's age
     getAge() {
         return this.age;
     }
