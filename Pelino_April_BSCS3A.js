@@ -110,18 +110,19 @@ let teacher1 = new Teacher("Mr. Yu", 35, "CSElec1");
 let school1 = new School("Calbayog City National High School", "Calbayog City");
 
 
+// Object containing school address
 let address = {
     city: "Calbayog City",
     province: "Samar",
     country: "Philippines"
 };
 
+// Object containing additional school information
 let schoolInfo = {
     principal: "Mr. Ortiz",
     totalStudents: 500,
     established: 1995
 };
-
 
 class BankAccount {
     #balance; 
