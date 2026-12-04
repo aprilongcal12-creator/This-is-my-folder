@@ -195,14 +195,17 @@ if (students.length >= 3) {
 }
 
 
+// For loop to display all students
 for (let i = 0; i < students.length; i++) {
     console.log("Student:", students[i]);
 }
 
+// For...of loop to display all subjects
 for (let subject of subjects) {
     console.log("Subject:", subject);
 }
 
+// While loop to display all grades
 let i = 0;
 
 while (i < grades.length) {
