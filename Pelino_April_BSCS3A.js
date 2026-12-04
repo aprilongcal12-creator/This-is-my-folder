@@ -64,12 +64,14 @@ class Student extends Person {
     }
 }
 
+// Teacher class inherits from Person
 class Teacher extends Person {
     constructor(name, age, subject) {
         super(name, age);
         this.subject = subject;
     }
 
+    // Displays the subject being taught
     teach() {
         return `${this.name} is teaching ${this.subject}.`;
     }
